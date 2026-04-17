@@ -1,0 +1,67 @@
+iso3,country_mapped,region,continent,development_status
+EGY,Egypt,Africa,Northern Africa,Developing
+LBY,Libya,Africa,Northern Africa,Developing
+MAR,Morocco,Africa,Northern Africa,Developing
+TUN,Tunisia,Africa,Northern Africa,Developing
+ETH,Ethiopia,Africa,Sub-Saharan Africa,Developing
+KEN,Kenya,Africa,Sub-Saharan Africa,Developing
+ZWE,Zimbabwe,Africa,Sub-Saharan Africa,Developing
+NGA,Nigeria,Africa,Sub-Saharan Africa,Developing
+PRI,Puerto Rico,Americas,Latin America and the Caribbean,Developing
+GTM,Guatemala,Americas,Latin America and the Caribbean,Developing
+MEX,Mexico,Americas,Latin America and the Caribbean,Developing
+NIC,Nicaragua,Americas,Latin America and the Caribbean,Developing
+ARG,Argentina,Americas,Latin America and the Caribbean,Developing
+BOL,Bolivia,Americas,Latin America and the Caribbean,Developing
+BRA,Brazil,Americas,Latin America and the Caribbean,Developing
+CHL,Chile,Americas,Latin America and the Caribbean,Developing
+COL,Colombia,Americas,Latin America and the Caribbean,Developing
+ECU,Ecuador,Americas,Latin America and the Caribbean,Developing
+PER,Peru,Americas,Latin America and the Caribbean,Developing
+URY,Uruguay,Americas,Latin America and the Caribbean,Developing
+VEN,Venezuela,Americas,Latin America and the Caribbean,Developing
+CAN,Canada,Americas,Northern America,Developed
+USA,United States,Americas,Northern America,Developed
+KAZ,Kazakhstan,Asia,Central Asia,Developing
+KGZ,Kyrgyzstan,Asia,Central Asia,Developing
+TJK,Tajikistan,Asia,Central Asia,Developing
+UZB,Uzbekistan,Asia,Central Asia,Developing
+CHN,China,Asia,Eastern Asia,Developing
+HKG,Hong Kong,Asia,Eastern Asia,Developing
+MAC,Macao,Asia,Eastern Asia,Developing
+JPN,Japan,Asia,Eastern Asia,Developed
+MNG,Mongolia,Asia,Eastern Asia,Developing
+KOR,South Korea,Asia,Eastern Asia,Developing
+IDN,Indonesia,Asia,South-eastern Asia,Developing
+MYS,Malaysia,Asia,South-eastern Asia,Developing
+MMR,Myanmar,Asia,South-eastern Asia,Developing
+PHL,Philippines,Asia,South-eastern Asia,Developing
+SGP,Singapore,Asia,South-eastern Asia,Developing
+THA,Thailand,Asia,South-eastern Asia,Developing
+VNM,Vietnam,Asia,South-eastern Asia,Developing
+BGD,Bangladesh,Asia,Southern Asia,Developing
+IND,India,Asia,Southern Asia,Developing
+IRN,Iran,Asia,Southern Asia,Developing
+MDV,Maldives,Asia,Southern Asia,Developing
+PAK,Pakistan,Asia,Southern Asia,Developing
+ARM,Armenia,Asia,Western Asia,Developing
+CYP,Cyprus,Asia,Western Asia,Developed
+IRQ,Iraq,Asia,Western Asia,Developing
+JOR,Jordan,Asia,Western Asia,Developing
+LBN,Lebanon,Asia,Western Asia,Developing
+TUR,Turkey,Asia,Western Asia,Developing
+CZE,Czech Republic,Europe,Eastern Europe,Developed
+ROU,Romania,Europe,Eastern Europe,Developed
+RUS,Russia,Europe,Eastern Europe,Developed
+SVK,Slovakia,Europe,Eastern Europe,Developed
+UKR,Ukraine,Europe,Eastern Europe,Developed
+GBR,United Kingdom,Europe,Northern Europe,Developed
+AND,Andorra,Europe,Southern Europe,Developed
+GRC,Greece,Europe,Southern Europe,Developed
+SRB,Serbia,Europe,Southern Europe,Developed
+DEU,Germany,Europe,Western Europe,Developed
+NLD,Netherlands,Europe,Western Europe,Developed
+AUS,Australia,Oceania,Australia and New Zealand,Developed
+NZL,New Zealand,Oceania,Australia and New Zealand,Developed
+TWN,Taiwan,Asia,Eastern Asia,Developed
+NIR,Northern Ireland,Europe,Western Europe,Developed
